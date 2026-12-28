@@ -25,12 +25,13 @@ typedef struct {
     const char *message;
 } LookupError;
 
-define_result(IntResult, int, const char *) define_result(DoubleResult, double, int)
-    define_result(HalfResult, double, const char *)
-        define_result(UserResult, User, LookupError)
-            define_result(PointerResult, int *, const char *)
+define_result(IntResult, int, const char *)
+define_result(DoubleResult, double, int)
+define_result(HalfResult, double, const char *)
+define_result(UserResult, User, LookupError)
+define_result(PointerResult, int *, const char *)
 
-                static void test_ok(void) {
+static void test_ok(void) {
     IntResult result = Ok(42);
     CHECK(result.tag == Ok);
     CHECK(is_ok(result));
