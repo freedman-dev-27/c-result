@@ -1,0 +1,29 @@
+# Executables
+/main
+/main.exe
+/c-result
+/c-result.exe
+
+# Build artifacts
+/build/
+*.o
+*.obj
+*.a
+*.dSYM/
+
+# Debugging symbols
+*.pdb
+
+# Build directories
+build/
+cmake-build-*/
+
+# IDE and language server
+.idea/
+.cache/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
